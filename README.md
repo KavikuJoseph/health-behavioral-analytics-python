@@ -159,6 +159,32 @@ python scripts/regression_analysis.py
 python scripts/machine_learning.py
 ```
 
+## Project Testing and Quality Assurance
+
+The entire analytical workflow was tested using an automated
+Python execution script.
+
+| Testing Metric | Result |
+|---|---:|
+| Total analysis scripts | 14 |
+| Successfully executed | 14 |
+| Failed scripts | 0 |
+| Execution success rate | 100% |
+| Dependency conflicts | None detected |
+
+All scripts executed successfully in the development environment.
+
+To execute the complete analytical workflow:
+
+    python run_all.py
+
+To verify dependency compatibility:
+
+    python -m pip check
+
+[View Automated Testing Report](reports/project_test_report.txt)
+
+
 ## Limitations
 
 - The dataset contains observations from one individual.
