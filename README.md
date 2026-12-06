@@ -1,282 +1,182 @@
 
+# Personal Health and Behavioral Analytics Using Python
 
-\# Personal Health and Behavioral Analytics Using Python
+**Author: Kaviku Joseph alias Top G K**
 
+Data Analytics | Statistical Modelling | Machine Learning
 
+---
 
-\## Project Overview
+## Project Overview
 
+An end-to-end Python data science project investigating associations between lifestyle behaviors, emotional well-being and personal health indicators.
 
+The project demonstrates a complete analytical workflow, from raw data preprocessing to statistical modelling, machine learning evaluation and hyperparameter optimization.
 
-An end-to-end data science project investigating relationships
+## Project Highlights
 
-between lifestyle behaviors, emotional well-being and personal
+| Metric | Value |
+|---|---:|
+| Original observations | 54 |
+| Cleaned variables | 15 |
+| Modelling observations | 53 |
+| Python analysis scripts | 14 |
+| Visualizations | 27 |
+| Hyperparameter configurations | 80 |
+| Cross-validation model fits during tuning | 400 |
+| Best tuning F1-score | 69.05% |
 
-health indicators using statistical analysis and machine learning.
+## Technology Stack
 
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- SciPy
+- Statsmodels
+- Scikit-learn
 
+## Analytical Methodology
 
-\## Dataset
+### Data Preparation
 
+- Data importing and cleaning
+- Missing value analysis
+- Exploratory data analysis
+- Descriptive statistics
 
+### Statistical Analysis
 
-\- Original observations: 54
+- Pearson and Spearman correlation
+- Hypothesis testing
+- Bonferroni correction
+- Simple and multiple linear regression
+- Regression diagnostics
+- Variance Inflation Factor
+- One-way ANOVA
+- Tukey post-hoc analysis
+- Kruskal-Wallis test
 
-\- Original variables: 18
+### Machine Learning
 
-\- Cleaned variables: 15
+- Logistic regression
+- Decision tree classification
+- Random forest classification
+- Chronological train-test splitting
+- Confusion matrix and ROC-AUC
+- Time-series cross-validation
+- Hyperparameter tuning using GridSearchCV
 
-\- Observations used in predictive modelling: 53
-
-\- Data type: Longitudinal personal health records
-
-\- Data collection period: October-November 2026
-
-
-
-\## Technologies Used
-
-
-
-\- Python
-
-\- Pandas
-
-\- NumPy
-
-\- Matplotlib
-
-\- Seaborn
-
-\- SciPy
-
-\- Statsmodels
-
-\- Scikit-learn
-
-
-
-\## Analytical Methodology
-
-
-
-1\. Data cleaning and preprocessing
-
-2\. Exploratory data analysis
-
-3\. Descriptive statistics
-
-4\. Advanced data visualization
-
-5\. Pearson and Spearman correlation
-
-6\. Hypothesis testing
-
-7\. Bonferroni correction
-
-8\. Simple linear regression
-
-9\. Multiple linear regression
-
-10\. Regression diagnostics and VIF
-
-11\. ANOVA and Tukey post-hoc analysis
-
-12\. Kruskal-Wallis test
-
-13\. Logistic regression
-
-14\. Decision tree classification
-
-15\. Random forest classification
-
-16\. Chronological train-test splitting
-
-17\. Time-series cross-validation
-
-18\. Hyperparameter tuning using GridSearchCV
-
-
-
-\## Key Statistical Findings
-
-
+## Key Statistical Findings
 
 | Analysis | Result |
-
 |---|---:|
-
 | Sleep vs irritation correlation | -0.6874 |
-
 | Irritation vs mood correlation | -0.8134 |
-
 | Sleep vs health score correlation | 0.7681 |
-
 | Simple regression R-squared | 0.4725 |
-
 | Multiple regression R-squared | 0.5200 |
-
 | ANOVA F-statistic | 16.7033 |
-
 | ANOVA eta squared | 0.4005 |
-
 | In-sample logistic regression AUC | 0.859 |
 
+Sleep duration exhibited a consistent negative association with recorded irritation duration.
 
+## Correlation Analysis
 
-Sleep duration demonstrated a consistent negative association
+![Correlation Heatmap](visualizations/correlation_heatmap.png)
 
-with irritation duration across several analytical methods.
+## Linear Regression
 
+![Regression Analysis](visualizations/regression_plot.png)
 
+## Analysis of Variance
 
-\## Correlation Analysis
+![ANOVA Results](visualizations/anova_group_means.png)
 
+## Machine Learning Evaluation
 
+### Initial Chronological Test Results
 
-!\[Correlation Heatmap](visualizations/correlation\_heatmap.png)
+| Model | Accuracy | F1-score | ROC-AUC |
+|---|---:|---:|---:|
+| Baseline | 0.4545 | 0.0000 | 0.5000 |
+| Logistic Regression | 0.5455 | 0.6154 | 0.6667 |
+| Decision Tree | 0.5455 | 0.5455 | 0.6000 |
+| Random Forest | 0.5455 | 0.6154 | 0.7333 |
 
-
-
-\## Regression Analysis
-
-
-
-!\[Regression Analysis](visualizations/regression\_plot.png)
-
-
-
-\## Analysis of Variance
-
-
-
-!\[ANOVA](visualizations/anova\_group\_means.png)
-
-
-
-\## Machine Learning Performance
-
-
+### Hyperparameter Optimization
 
 | Model | Initial CV F1 | Tuned CV F1 |
-
 |---|---:|---:|
-
 | Decision Tree | 0.6021 | 0.6905 |
-
 | Logistic Regression | 0.6021 | 0.6656 |
-
 | Random Forest | 0.5763 | 0.6378 |
 
+![Hyperparameter Optimization](visualizations/tuning_comparison.png)
 
+The decision tree achieved the highest model-selection F1-score after hyperparameter tuning.
 
-A total of 80 hyperparameter configurations were evaluated
+## Feature Importance
 
-through 400 cross-validation model fits.
+![Random Forest Feature Importance](visualizations/feature_importance.png)
 
+## Project Structure
 
+    Health_Analytics_Portfolio/
+    |-- data/
+    |-- scripts/
+    |-- visualizations/
+    |-- reports/
+    |-- requirements.txt
+    |-- run_all.py
+    |-- .gitignore
+    |-- README.md
 
-The decision tree achieved the highest tuning F1-score.
+## Installation
 
+Install the required Python dependencies:
 
+```bash
+python -m pip install -r requirements.txt
+```
 
-\## Hyperparameter Optimization
+## Running the Project
 
+From the project root directory, execute:
 
+```bash
+python run_all.py
+```
 
-!\[Model Optimization](visualizations/tuning\_comparison.png)
+Individual analysis scripts can also be executed separately:
 
+```bash
+python scripts/statistics_analysis.py
+python scripts/correlation_analysis.py
+python scripts/regression_analysis.py
+python scripts/machine_learning.py
+```
 
+## Limitations
 
-\## Project Structure
+- The dataset contains observations from one individual.
+- The sample size is relatively small.
+- Daily observations may exhibit temporal dependence.
+- Correlation does not establish causation.
+- Tuned validation scores require independent validation.
+- The models classify same-day observations rather than forecasting future health outcomes.
+- The project is educational and not intended for clinical diagnosis.
 
+## Data Privacy
 
+This complete project contains original personal health records and is intended for restricted access.
 
-&#x20;   Health\_Analytics\_Portfolio/
+## Author
 
-&#x20;   ├── data/
+**Kaviku Joseph alias Top G K**
 
-&#x20;   ├── scripts/
+Data Analyst and Software Engineer
 
-&#x20;   ├── visualizations/
-
-&#x20;   ├── reports/
-
-&#x20;   ├── requirements.txt
-
-&#x20;   └── README.md
-
-
-
-\## Installation
-
-
-
-Install the required dependencies:
-
-
-
-&#x20;   python -m pip install -r requirements.txt
-
-
-
-\## Running the Analysis
-
-
-
-Execute the scripts from the project root directory.
-
-
-
-&#x20;   python scripts/statistics\_analysis.py
-
-&#x20;   python scripts/correlation\_analysis.py
-
-&#x20;   python scripts/regression\_analysis.py
-
-&#x20;   python scripts/anova\_analysis.py
-
-&#x20;   python scripts/machine\_learning.py
-
-&#x20;   python scripts/cross\_validation.py
-
-&#x20;   python scripts/hyperparameter\_tuning.py
-
-
-
-\## Limitations
-
-
-
-\- Small dataset from a single individual.
-
-\- Observations may exhibit temporal dependence.
-
-\- Correlation does not establish causation.
-
-\- Optimized validation scores require independent validation.
-
-\- This project is educational, not a clinical prediction system.
-
-
-
-\## Data Privacy
-
-
-
-The project contains original personal health records.
-
-Repository access should be restricted to authorized individuals.
-
-
-
-\## Author
-
-
-
-Data Analyst | Python | Excel | SPSS |
-
-Statistical Modelling | Machine Learning
-
-
-
+Python | Excel | SPSS | Statistics | Machine Learning
