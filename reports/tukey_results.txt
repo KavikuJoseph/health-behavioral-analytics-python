@@ -1,0 +1,8 @@
+     Multiple Comparison of Means - Tukey HSD, FWER=0.05      
+==============================================================
+   group1       group2    meandiff p-adj  lower  upper  reject
+--------------------------------------------------------------
+Longer sleep Medium sleep   0.7008 0.0179 0.1033 1.2984   True
+Longer sleep  Short sleep   1.4432    0.0 0.8229 2.0634   True
+Medium sleep  Short sleep   0.7423 0.0016 0.2548 1.2298   True
+--------------------------------------------------------------
